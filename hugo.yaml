@@ -1,0 +1,55 @@
+baseURL: "https://lllyteins.github.io/"
+languageCode: "zh-CN"
+title: "Canta Per Me"
+theme: "PaperMod"
+enableRobotsTXT: true
+buildDrafts: false
+
+pagination:
+  pagerSize: 10
+
+params:
+  env: production
+  title: "Canta Per Me"
+  description: "系统、推理与 Rust"
+  author: "lllyteins"
+  defaultTheme: light
+  disableThemeToggle: true
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  hideAuthor: true
+  homeInfoParams:
+    Title: "Canta Per Me"
+    Content: "系统、推理，和一些折腾的记录。"
+
+menu:
+  main:
+    - identifier: posts
+      name: 文章
+      url: /posts/
+      weight: 10
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 20
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 30
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
